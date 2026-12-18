@@ -1,0 +1,4 @@
+cohort,period,traces,reasoning_coverage_pct,mean_reasoning_tokens_est,mean_messages,mean_structured_calls,format_error_pct
+Cyber (ARVO),2026-11-05,12297,98.99,16208,52.39,28.00,2.89
+ARVO,2026-11-13,6594,41.80,23423,41.33,21.96,3.05
+Cyber tasks,2026-11-13,4720,39.07,16236,40.45,21.44,4.09
