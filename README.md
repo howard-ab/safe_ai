@@ -12,6 +12,7 @@
 - [Сводка результатов](results.csv) — агрегаты трёх resolved-выборок.
 - [Код](trace_pipeline.py) и [тесты](test_pipeline.py).
 - [Пример записи нового трейса через API модели](generate_demo.py).
+- [Запуск DeepSeek 1017 через Fleet на MLspace](docs/DEEPSEEK_1017.md) и [скрипт preflight / запуска](scripts/fleet_1017.sh).
 
 ## Демонстрация
 
